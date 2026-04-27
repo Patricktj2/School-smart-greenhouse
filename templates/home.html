@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block title %}
+Home
+{% endblock %}
+{% block content %}
+    <p>Væksthus</p>
+    Sidste billed fra væksthus:
+    <br>
+    <img src="../static/img/{{image}}">
+    <br>
+    <button><a href="{{url_for('take_photo')}}">Take photo</a></button>
+    <p>Lysniveau: {{ lys_niveau }}%</p>
+    <p>Jordfugtighed: {{ fugtighed }}%, mere detaljeret information under soil</p>
+{% endblock %}
